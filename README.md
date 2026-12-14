@@ -1,18 +1,16 @@
 # SingleCell-PRISM: Light-Chain-Only Plasma-Cell Clones in AL Amyloidosis
 
-## ⚠️ Disclaimer
-
-The accompanying manuscript has not yet finished peer review. This repository is provided for research and reproducibility purposes only. The code and results should not be used independently to guide clinical diagnosis, prognosis, or treatment decisions.
-
 <img width="191" height="191" alt="image" src="https://github.com/user-attachments/assets/a802e6d8-9e6f-4687-a449-267c70658ab7" />
 
-This repository contains the analysis code accompanying the submitted manuscript:
+This repository contains the analysis code accompanying: 
 
-**Loss of Productive IgH in Plasma Cell Clones Underlies a Cardiac High-Risk Phenotype in AL Amyloidosis**
+## Citation
 
-**Authors:** Xuezhu Wang, Xinyi Xiong, Chengyang Xu, Yi Xu, Hongxiao Han, Ai Guan, Yajuan Gao, Jian Li, and Kaini Shen.
+**Loss of productive IGH expression in plasma cell clones is associated with a cardiac high-risk phenotype in systemic light-chain amyloidosis**
 
-The study integrates single-cell transcriptomics and paired B-cell receptor sequencing to characterize plasma-cell clones with loss of productive immunoglobulin heavy-chain expression, examine their isotype and light-chain composition, relate immunoglobulin status to transcriptional state and developmental potential, and evaluate the depth and saturation of heavy-chain repertoire detection.
+Xuezhu Wang, Xinyi Xiong, Chengyang Xu, Yi Xu, Hongxiao Han, Ai Guan, Yajuan Gao, Jian Li, and Kaini Shen.
+
+*Haematologica* (2026). [https://doi.org/10.3324/haematol.2026.301830](https://doi.org/10.3324/haematol.2026.301830)
 
 ## ✨ Overview
 
@@ -88,9 +86,12 @@ Reproduction requires alignment of cell-barcode conventions across scRNA-seq and
 
 When using this repository or its analytical workflow, please cite the associated manuscript:
 
-**Wang X, Xiong X, Xu C, Xu Y, Han H, Guan A, Gao Y, Li J, Shen K.** Loss of Productive IgH in Plasma Cell Clones Underlies a Cardiac High-Risk Phenotype in AL Amyloidosis.
+**Loss of productive IGH expression in plasma cell clones is associated with a cardiac high-risk phenotype in systemic light-chain amyloidosis**
 
-Formal journal, year, DOI, and BibTeX information should be added when available.
+Xuezhu Wang, Xinyi Xiong, Chengyang Xu, Yi Xu, Hongxiao Han, Ai Guan, Yajuan Gao, Jian Li, and Kaini Shen.
+
+*Haematologica* (2026). [https://doi.org/10.3324/haematol.2026.301830](https://doi.org/10.3324/haematol.2026.301830)
+
 
 ## 📄 License
 
